@@ -1,3 +1,16 @@
+## 👥 Team Project
+Final-year college project built collaboratively by a team of 4. Original repo: [adilsr-sec/Secured-voting-system](https://github.com/adilsr-sec/Secured-voting-system)
+
+### What this project covers
+- Blockchain-based voting on Ethereum, so votes can't be altered after they are cast
+- Smart contracts (Solidity) that automate voting and result counting
+- Biometric authentication (Face ID) to prevent identity fraud
+- Python (Flask) backend with IPFS for decentralized data storage
+
+### Security concepts demonstrated
+Immutability, cryptographic hashing, consensus, and secure handling of biometric data.
+
+
 #  Secured Voting System Using Blockchain
 
 A comprehensive, secure, and transparent electronic voting system built with Flask backend and modern web technologies. Integrates blockchain technology for immutable vote recording and advanced biometric authentication using facial recognition.
